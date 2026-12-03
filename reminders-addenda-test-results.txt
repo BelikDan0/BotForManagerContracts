@@ -1,0 +1,18 @@
+Reminders/addenda with input guidance fix, 2026-11-16
+
+Available tests: 482; passed: 356; skipped: 126; failures: 0; errors: 0.
+Reminder/addendum deterministic checks: 22 passed.
+Reminder/addendum PostgreSQL acceptance checks: 14 skipped (TEST_DATABASE_URL is unset).
+Test modules unavailable due to missing dependencies: 8.
+tests.test_access_scope: missing sqlalchemy
+tests.test_client_registry: missing openpyxl
+tests.test_company_card: missing httpx
+tests.test_company_card_access: missing pytest
+tests.test_company_card_dialog: missing pytest
+tests.test_contract_dialog: missing pytest
+tests.test_contract_workflow: missing pytest
+tests.test_document_template: missing docx
+
+compileall src migrations tests: passed.
+git diff --check: passed.
+No live PostgreSQL/Telegram/Google/LibreOffice validation was performed.

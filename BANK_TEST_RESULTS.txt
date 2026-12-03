@@ -1,0 +1,43 @@
+test_allocation_conservation_across_many_amounts (tests.test_bank_simulation.BankMoneyTests.test_allocation_conservation_across_many_amounts) ... ok
+test_already_paid_contract_retains_new_money_as_excess (tests.test_bank_simulation.BankMoneyTests.test_already_paid_contract_retains_new_money_as_excess) ... ok
+test_chronology_then_id_and_event_last (tests.test_bank_simulation.BankMoneyTests.test_chronology_then_id_and_event_last) ... ok
+test_contract_number_boundaries (tests.test_bank_simulation.BankMoneyTests.test_contract_number_boundaries) ... ok
+test_due_today_not_overdue_and_events_not_guessed (tests.test_bank_simulation.BankMoneyTests.test_due_today_not_overdue_and_events_not_guessed) ... ok
+test_exact_kopecks (tests.test_bank_simulation.BankMoneyTests.test_exact_kopecks) ... ok
+test_excess_not_added_to_obligations (tests.test_bank_simulation.BankMoneyTests.test_excess_not_added_to_obligations) ... ok
+test_full_payment_spans_schedule (tests.test_bank_simulation.BankMoneyTests.test_full_payment_spans_schedule) ... ok
+test_invalid_amounts (tests.test_bank_simulation.BankMoneyTests.test_invalid_amounts) ... ok
+test_receipt_validation (tests.test_bank_simulation.BankMoneyTests.test_receipt_validation) ... ok
+test_spec_advance_partial_and_remaining (tests.test_bank_simulation.BankMoneyTests.test_spec_advance_partial_and_remaining) ... ok
+test_tz_business_day (tests.test_bank_simulation.BankMoneyTests.test_tz_business_day) ... ok
+test_valid_money (tests.test_bank_simulation.BankMoneyTests.test_valid_money) ... ok
+test_balance_is_bank_account_balance_not_page_sum (tests.test_bank_statement.BankStatementTests.test_balance_is_bank_account_balance_not_page_sum) ... ok
+test_cursor_is_insertion_order_not_payment_date (tests.test_bank_statement.BankStatementTests.test_cursor_is_insertion_order_not_payment_date) ... ok
+test_invalid_cursor_and_limit (tests.test_bank_statement.BankStatementTests.test_invalid_cursor_and_limit) ... ok
+test_last_full_page_needs_no_extra_page (tests.test_bank_statement.BankStatementTests.test_last_full_page_needs_no_extra_page) ... ok
+test_late_backdated_operation_is_not_lost (tests.test_bank_statement.BankStatementTests.test_late_backdated_operation_is_not_lost) ... ok
+test_no_new_operations_preserves_cursor_and_balance (tests.test_bank_statement.BankStatementTests.test_no_new_operations_preserves_cursor_and_balance) ... ok
+test_pagination_no_gaps (tests.test_bank_statement.BankStatementTests.test_pagination_no_gaps) ... ok
+test_replay_preserves_bank_operation_id (tests.test_bank_statement.BankStatementTests.test_replay_preserves_bank_operation_id) ... ok
+test_ambiguous_contract_requires_owner_and_reject (tests.test_bank_postgres.BankPostgresTests.test_ambiguous_contract_requires_owner_and_reject) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_bank_outage_catch_up_without_cursor_advance (tests.test_bank_postgres.BankPostgresTests.test_bank_outage_catch_up_without_cursor_advance) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_bank_posting_is_separate_and_poll_pause_is_persistent (tests.test_bank_postgres.BankPostgresTests.test_bank_posting_is_separate_and_poll_pause_is_persistent) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_button_replay_after_balance_changed (tests.test_bank_postgres.BankPostgresTests.test_button_replay_after_balance_changed) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_no_payment_recalculates_debt_without_receipt (tests.test_bank_postgres.BankPostgresTests.test_no_payment_recalculates_debt_without_receipt) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_notification_failure_rolls_back_accounting_but_retains_bank_event (tests.test_bank_postgres.BankPostgresTests.test_notification_failure_rolls_back_accounting_but_retains_bank_event) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_notification_retry_does_not_recredit_and_revocation (tests.test_bank_postgres.BankPostgresTests.test_notification_retry_does_not_recredit_and_revocation) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_partial_full_excess_and_export (tests.test_bank_postgres.BankPostgresTests.test_partial_full_excess_and_export) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_permissions_and_group_denied (tests.test_bank_postgres.BankPostgresTests.test_permissions_and_group_denied) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_same_event_parallel_and_replay (tests.test_bank_postgres.BankPostgresTests.test_same_event_parallel_and_replay) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_statement_pages_resume_and_unknown_money_affects_bank_balance (tests.test_bank_postgres.BankPostgresTests.test_statement_pages_resume_and_unknown_money_affects_bank_balance) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+test_unknown_manual_confirm_and_double_confirmation (tests.test_bank_postgres.BankPostgresTests.test_unknown_manual_confirm_and_double_confirmation) ... skipped 'TEST_DATABASE_URL is not set; isolated PostgreSQL required'
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.015s
+
+OK (skipped=12)
+
+Syntax compileall: PASS
+Whitespace diff check: PASS
+Full unittest discover: 305 total, 226 passed, 71 skipped, 8 dependency import errors.
+No live PostgreSQL/Telegram/Google Sheets/T-Bank verification in this environment.

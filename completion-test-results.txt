@@ -1,0 +1,15 @@
+Contract completion update, 2026-11-16
+
+204 tests: 160 passed, 44 skipped, no failures.
+Skipped: PostgreSQL acceptance tests require TEST_DATABASE_URL; PDF conversion requires LibreOffice.
+Telegram, real Drive and PostgreSQL were not exercised in this environment.
+compileall src migrations tests: passed.
+
+Sheets: operation=upsert tab=Проекты conflict
+Sheets: operation=upsert tab=Проекты conflict
+Sheets: operation=upsert tab=Проекты conflict
+Sheets: operation=upsert tab=Проекты error=TimeoutError status=None retryable=True
+----------------------------------------------------------------------
+Ran 204 tests in 0.374s
+
+OK (skipped=44)

@@ -1,0 +1,52 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials*.json
+*service_account*.json
+*service-account*.json
+*.pem
+*.key
+.aws/
+
+# Client documents, exports, runtime data
+documents/
+data/
+storage/
+downloads/
+uploads/
+backups/
+*.doc
+*.docx
+# Sanitized reusable template; original client documents remain ignored.
+!templates/geo.docx
+*.pdf
+*.xls
+*.xlsx
+*.csv
+*.dump
+*.sql
+*.sqlite*
+*.log
+logs/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

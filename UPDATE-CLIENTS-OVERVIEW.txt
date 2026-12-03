@@ -1,0 +1,30 @@
+Обновление «Клиенты», «Архив», команда и статусы
+
+Архив применяется поверх предыдущего обновления услуг/графика оплат.
+
+1. Остановите бота.
+2. Распакуйте архив в E:\Bot с заменой файлов и сохранением папок.
+3. Из E:\Bot выполните:
+   .\.venv\Scripts\python.exe -m alembic heads
+   .\.venv\Scripts\python.exe -m alembic upgrade head
+   .\.venv\Scripts\python.exe -m alembic current
+   Ожидается: 0005_staff_overview_sync (head).
+4. Запустите бота и в личном чате собственника отправьте /registry_rebuild.
+5. Дождитесь результата /registry_status.
+   ТехноПром появится в «Клиентах», в разделе «Данные бота · источник PostgreSQL».
+   Если ещё нет услуг старого договора — /contract_finance 1.
+6. Команды назначения и статусов: /project_controls либо кнопка в меню.
+   /employees — список сотрудников с Telegram ID.
+   /project_team 1 — менеджер проекта и ID услуг.
+   /assign_sales ID_ПРОЕКТА TELEGRAM_ID — назначить менеджера продаж.
+   /assign_responsible ID_УСЛУГИ TELEGRAM_ID — назначить исполнителя.
+   /assign_responsible ID_УСЛУГИ none — снять исполнителя.
+   /project_status ID_ПРОЕКТА paused — приостановить проект.
+   /project_status ID_ПРОЕКТА completed — завершить и отразить в Архиве.
+   /project_status ID_ПРОЕКТА active — вернуть в работу.
+
+Статусы проекта не подтверждают подписание или оплату.
+Без назначения сотрудников отображается «Не назначен».
+Старые неподключённые строки сохраняются. Скрытый __db_row_id не изменяйте.
+Редактирование Google Таблицы не меняет базу данных.
+Подробности: docs/clients-overview.md.

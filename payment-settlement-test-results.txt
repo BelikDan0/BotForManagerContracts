@@ -1,0 +1,21 @@
+Payment allocation/refund update, 2026-11-19
+
+Available suite: 514 tests; passed: 371; skipped: 143; failures: 0; errors: 0.
+New monetary input/conservation tests: 14 passed.
+Additional conservative multi-invoice matching regression: passed.
+New PostgreSQL acceptance tests: 14 skipped (TEST_DATABASE_URL is unset).
+New SQL compilation checks: 3 skipped (SQLAlchemy unavailable).
+Modules unavailable due to missing dependencies: 8.
+tests.test_access_scope: sqlalchemy
+tests.test_client_registry: openpyxl
+tests.test_company_card: httpx
+tests.test_company_card_access: pytest
+tests.test_company_card_dialog: pytest
+tests.test_contract_dialog: pytest
+tests.test_contract_workflow: pytest
+tests.test_document_template: docx
+
+compileall src migrations tests: passed.
+git diff --check: passed.
+Application/migration modules parse with Python 3.11 grammar.
+PostgreSQL migration/transaction checks and live Telegram/Google/LibreOffice were not executed in this environment.
